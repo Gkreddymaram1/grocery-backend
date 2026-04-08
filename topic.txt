@@ -1,0 +1,12 @@
+package
+
+
+express
+nodemon
+mongoose
+dotenv
+bcryptjs
+jwt
+cors
+nodemailer
+multer
